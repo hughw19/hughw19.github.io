@@ -223,8 +223,8 @@ var I18N_LANG_DATA = {
       item7: '2023 ICRA Outstanding Manipulation Paper Award - Finalist',
       item8:
         '2022 World Artificial Intelligence Conference Outstanding Young Paper Award',
-      item9:
-        '1st prize winner of <a style="font-size:16px;" href="https://sapien.ucsd.edu/challenges/maniskill2021/">SAPIEN ManiSkill Challenge 2021</a> (no external annotation track).',
+      // item9:
+      //   '1st prize winner of <a style="font-size:16px;" href="https://sapien.ucsd.edu/challenges/maniskill2021/">SAPIEN ManiSkill Challenge 2021</a> (no external annotation track).',
       item10: 'Eurographics 2019 Best Paper Honorable Mention.',
       item11: '2026 Beijing Youth May Fourth Medal',
       item12: '2026 RSS  Outstanding Paper Award - Finalist',
