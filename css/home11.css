@@ -500,7 +500,6 @@ pre {
   flex-direction: column;
   min-height: 145px;
   height: auto;
-  /* padding-bottom: 36px; */
 }
 .main-selected .selected-item .item-title {
   font-family: 'Lato';
@@ -547,10 +546,13 @@ pre {
   font-weight: 700;
 }
 .main-selected .selected-item .button {
+  /* Normal flow prevents long titles and awards from overlapping the links. */
   display: flex;
-  position: absolute;
-  bottom: 0px;
-  left: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+  margin-top: auto;
+  padding-top: 10px;
 }
 .main-selected .selected-item .button a {
   position: relative;
@@ -564,22 +566,15 @@ pre {
   background: #ffffffb3;
   /* border: 0.5px solid var(--accent); */
   border-radius: 2px;
-  margin-right: 12px;
+  margin-right: 0;
   box-sizing: border-box;
 }
-.main-selected .selected-item .button a::after {
-  content: '';
-  position: absolute;
-  width: 1px;
-  height: 10px;
-  top: 8px;
-  background: #000;
-  right: -6px;
-  border-radius: 2px;
-}
-.main-selected .selected-item .button a:last-child::after {
-  content: '';
-  width: 0 !important;
+.main-selected .selected-item .button a + a::before {
+  /* Separator and spacing follow actual link order, independent of HTML whitespace. */
+  content: '|';
+  display: inline-block;
+  margin-right: 6px;
+  color: #38393c;
 }
 .main-selected .selected-item .button a:hover {
   text-decoration: none;
@@ -770,11 +765,6 @@ pre p {
   }
   .main-selected .selected-item .decs a {
     font-size: 0.1rem;
-  }
-  .main-selected .selected-item .button {
-    position: relative;
-    display: flex;
-    flex-wrap: wrap;
   }
   .main-selected .selected-item {
     margin-top: 0.22rem;
@@ -1013,79 +1003,12 @@ pre p {
   }
 }
 
-@keyframes slideDown {
-  from {
-    opacity: 0;
-    transform: translateY(-20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
-@keyframes slideUp {
-  from {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  to {
-    opacity: 0;
-    transform: translateY(-20px);
-  }
-}
 
-details.publications-toggle {
-  overflow: hidden;
-}
 
-details.publications-toggle[open] {
-  display: flex;
-  flex-direction: column;
-}
-
-details.publications-toggle > summary {
-  list-style: none;
-  cursor: pointer;
-  display: block;
-  text-align: right;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 13px;
-  color: var(--accent);
-  font-weight: 400;
-  text-decoration: none;
-  margin-top: 10px;
-  padding: 0;
-  border: none;
-  background: none;
-  transition: color 0.2s ease;
-}
-
-details.publications-toggle[open] > summary {
-  order: 1;
-  font-size: 0;
-}
-
-details.publications-toggle[open] > summary::after {
-  content: 'Show Less';
-  font-size: 13px;
-}
-
-details.publications-toggle > summary:hover {
-  text-decoration: none;
-  color: var(--accent-hover);
-}
 
 #opportunities[data-lang='en'] b {
   font-weight: 400;
-}
-
-.hidden-publications {
-  animation: slideDown 0.4s ease-out forwards;
-}
-
-details.publications-toggle[open] .hidden-publications {
-  animation: slideDown 0.4s ease-out forwards;
 }
 
 /* Chinese keeps its original (pre-enlargement) font sizes; desktop only.
@@ -1170,4 +1093,50 @@ details.publications-toggle[open] .hidden-publications {
   .main-selected .pub-video-link .pub-video {
     display: none;
   }
+}
+
+/* Publication view controls follow the existing academic card typography and accent. */
+.main-selected [hidden] { display: none !important; }
+.publications-controls { margin: 8px 0 28px; font-size: 14px; line-height: 1.8; }
+.publications-controls button,
+.publications-more { border: 0; padding: 0; background: transparent; color: var(--accent, #0066cc); font: inherit; cursor: pointer; }
+.publications-controls a { color: var(--accent, #0066cc); text-decoration: none; }
+.publications-controls button[aria-pressed='true'] { color: inherit; font-weight: 700; text-decoration: underline; }
+.publications-controls button:hover,
+.publications-controls a:hover,
+.publications-more:hover { text-decoration: underline; }
+.publications-controls button:focus-visible,
+.publications-controls a:focus-visible,
+.publications-more:focus-visible { outline: 2px solid var(--accent, #0066cc); outline-offset: 4px; }
+.publication-group-title { margin: 30px 0 22px; font-size: 16px; font-weight: 700; scroll-margin-top: 90px; }
+.publication-unit { scroll-margin-top: 90px; }
+.publications-more { display: block; margin: 12px 0 0 auto; font-size: 14px; }
+/* Keep HTML indentation outside code from becoming visible citation whitespace. */
+.publication-unit .publication-citation {
+  display: block;
+  margin: 12px 0 24px;
+  padding: 0;
+  text-align: left;
+  white-space: normal;
+}
+/* Citation text owns its whitespace and wraps long fields within the page width. */
+.publication-unit .publication-citation code {
+  margin: 0;
+  max-width: 100%;
+  font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+@media (max-width: 768px) {
+  .publication-unit .publication-citation code {
+    font-size: 12px;
+  }
+}
+@media (max-width: 768px) {
+  .publications-controls { font-size: 13px; margin-bottom: 22px; line-height: 1.9; }
+  .publication-group-title { font-size: 15px; margin: 26px 0 18px; }
 }

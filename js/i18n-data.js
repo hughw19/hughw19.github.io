@@ -86,6 +86,9 @@ var I18N_LANG_DATA = {
       item8: '中国科协第十一届全国委员会委员',
     },
     swiper: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer，攻克灵巧手转笔世界级难题！机器人精通十种不同转笔技巧，转速提升近三倍，500 次真机实验，平均成功率 98%',
       slide1:
         '2026年2月9日，习近平总书记在北京调研接见银河通用创始人王鹤，Galbot G1 展示进展。',
       slide2:
@@ -111,6 +114,9 @@ var I18N_LANG_DATA = {
       //   '全球首个具备自主学习能力的人形机器人Galbot ET1，搭载银河通用自研的物理世界原生智能体AstraBrain-Agent，可实时观察周围环境、理解语言指令，并动态规划自身行为和动作序列。',
     },
     swiperPhone: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer，攻克灵巧手转笔世界级难题！机器人精通十种不同转笔技巧，转速提升近三倍，500 次真机实验，平均成功率 98%',
       slide1:
         '<a href="https://mp.weixin.qq.com/s/rUBVh4CJnax_vmlMP1Pegg">2026年2月9日，习近平总书记在北京调研接见银河通用创始人王鹤，Galbot G1 展示进展。</a>',
       slide2:
@@ -260,6 +266,9 @@ var I18N_LANG_DATA = {
         'Member, the 11th National Committee of the China Association for Science and Technology (CAST)',
     },
     swiper: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer: Tackling the long-standing challenge of robotic pen spinning. Robots master ten distinct pen-spinning techniques, achieving nearly three times the spinning speed of prior related work and a 98% average success rate across 500 real-robot trials.',
       slide1:
         'On February 9, 2026, President Xi Jinping visited Beijing and met with Prof. He Wang, where Galbot G1 demonstrated its latest progress.',
       slide2:
@@ -286,6 +295,9 @@ var I18N_LANG_DATA = {
         'Galbot ET1, the world’s first humanoid robot with autonomous learning capabilities, is powered by Galbot’s proprietary AstraBrain-Agent, a native agent for the physical world. It can perceive its surroundings in real time, understand language instructions, and dynamically plan its behaviors and action sequences.',
     },
     swiperPhone: {
+      // RoboPSer caption supplied for the homepage video showcase.
+      slide13:
+        'RoboPSer: Tackling the long-standing challenge of robotic pen spinning. Robots master ten distinct pen-spinning techniques, achieving nearly three times the spinning speed of prior related work and a 98% average success rate across 500 real-robot trials.',
       slide1:
         '<a href="https://mp.weixin.qq.com/s/rUBVh4CJnax_vmlMP1Pegg">On February 9, 2026, President Xi Jinping visited Beijing and met with Prof. He Wang, where Galbot G1 demonstrated its latest progress.</a>',
       slide2:
