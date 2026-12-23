@@ -61,18 +61,18 @@ var I18N_LANG_DATA = {
         '<a style="font-size:14px;" href="https://sapien.ucsd.edu/challenges/maniskill2021/">2021年ICLR机器人泛化技能挑战赛</a>ManiSkill无标注赛道冠军',
       item10: '2019年欧洲图形学会议最佳论文提名',
       item11: '2026年北京青年五四奖章',
-      item12: 'RSS 2026 最佳论文候选',
+      item12: '2026 年机器人：科学与系统大会（RSS 2026）杰出论文奖入围',
       item13:
         '<a style="font-size:14px;" href="https://news.cctv.cn/2026/07/19/ARTIkuJod4GNLlmTivWkwE5q260719.shtml" target="_blank">2026年央视《2026中国·AI盛典》“年度AI人物”</a>',
-      item14: 'IROS 2026 最佳娱乐与休闲机器人奖',
+      item14: '2026 年 IEEE/RSJ 智能机器人与系统国际会议（IROS 2026）最佳娱乐与趣味论文奖',
     },
     teaching: {
       title: '教学',
       label: '北京大学本科课程：',
       item1:
-        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834020_18972">具身智能导论</a>，2026年春季',
+        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834020_18972">具身智能导论</a>，2027年春季',
       item2:
-        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834920_15659">计算机视觉导论</a>，2026年春季',
+        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834920_15659">计算机视觉导论</a>，2027年春季',
     },
     professional: {
       title: '专业服务',
@@ -221,7 +221,7 @@ var I18N_LANG_DATA = {
       title: 'Awards & Honors',
       item1: '2025 World Internet Conference Leading Technology Award',
       item2:
-        'Fortune magazine\'s 2025 "China\'s 40 Under 40 Business Leaders".',
+        'Fortune magazine\'s 2025 "China\'s 40 Under 40 Business Leaders"',
       item3: '2025 MIT Technology Review "Innovators Under 35" (TR35 China)',
       item4: '2024 Ant Technology Award',
       item5: '2024 Intel China Academic Talent Program Honorary Scholar',
@@ -231,20 +231,20 @@ var I18N_LANG_DATA = {
         '2022 World Artificial Intelligence Conference Outstanding Young Paper Award',
       // item9:
       //   '1st prize winner of <a style="font-size:16px;" href="https://sapien.ucsd.edu/challenges/maniskill2021/">SAPIEN ManiSkill Challenge 2021</a> (no external annotation track).',
-      item10: 'Eurographics 2019 Best Paper Honorable Mention.',
+      item10: '2019 Eurographics Honorable Mention',
       item11: '2026 Beijing Youth May Fourth Medal',
       item12: '2026 RSS  Outstanding Paper Award - Finalist',
       item13:
         '<a style="font-size:16px;" href="https://news.cctv.cn/2026/07/19/ARTIkuJod4GNLlmTivWkwE5q260719.shtml" target="_blank">2026 AI Person of the Year, 2026 China AI Gala</a>',
-      item14: 'IROS 2026 Best Entertainment and Amusement Paper Award',
+      item14: '2026 IROS Best Entertainment and Amusement Paper Award',
     },
     teaching: {
       title: 'Teaching',
       label: 'Undergraduate courses at Peking University:',
       item1:
-        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834020_18972">Introduction to Embodied AI</a>, Spring 2026',
+        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834020_18972">Introduction to Embodied AI</a>, Spring 2027',
       item2:
-        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834920_15659">Introduction to Computer Vision</a>, Spring 2026',
+        '<a href="https://dean.pku.edu.cn/service/web/courseDetail.php?flag=1&zxjhbh=BZ2526204834920_15659">Introduction to Computer Vision</a>, Spring 2027',
     },
     professional: {
       title: 'Professional Service',
